@@ -40,7 +40,7 @@
 
 | GitHub Stats | Top Languages |
 |---|---|
-| ![Faith's GitHub stats](https://github-readme-stats.vercel.app/api?username=ObiFaith&show_icons=true&include_all_commits=true&hide_border=true) | ![Faith's top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ObiFaith&langs_count=8&layout=compact&hide_border=true) |
+| ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=ObiFaith&show_icons=true&include_all_commits=true&hide_border=true&theme=tokyonight) | ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ObiFaith&langs_count=8&layout=compact&hide_border=true&theme=tokyonight) |
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ObiFaith&theme=dark)](https://git.io/streak-stats)
 
